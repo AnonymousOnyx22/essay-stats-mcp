@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4
+
+- Update dependencies, including the MCP SDK (1.32.3), TypeScript 7.1 and Vitest 5.1.
+
 ## 0.1.3
 
 - New tool sentence_variety shows how much sentence lengths change in an essay, with short, medium and long counts and runs of sentences that are about the same length.
