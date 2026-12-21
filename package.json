@@ -1,6 +1,6 @@
 {
   "name": "essay-stats-mcp",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Essay Stats MCP counts words and pages offline for essays, scores readability, flags passive voice and filler words, and checks word limits against assignment requirements. No account, no network.",
   "type": "module",
   "main": "build/src/index.js",
@@ -47,7 +47,15 @@
     "mcp server",
     "model context protocol",
     "claude desktop",
-    "cursor"
+    "cursor",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "claude-desktop",
+    "claude-code",
+    "windsurf",
+    "student",
+    "education"
   ],
   "author": "AnonymousOnyx22",
   "license": "MIT",
@@ -55,7 +63,7 @@
     "type": "git",
     "url": "git+https://github.com/AnonymousOnyx22/essay-stats-mcp.git"
   },
-  "homepage": "https://github.com/AnonymousOnyx22/essay-stats-mcp#readme",
+  "homepage": "https://brightspacemcp.com/more-mcps/",
   "bugs": {
     "url": "https://github.com/AnonymousOnyx22/essay-stats-mcp/issues"
   },
