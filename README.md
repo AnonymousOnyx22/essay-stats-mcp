@@ -18,6 +18,8 @@ Essay Stats MCP is an essay word counter and writing checker that runs offline. 
 
 There is no account, no API key and no network call. Your essay text never leaves your machine.
 
+> This MCP server is 100% free and open source. Browse all 14 free student tools at [brightspacemcp.com/more-mcps](https://brightspacemcp.com/more-mcps), or get 24/7 phone alerts & live calendar sync with the optional [$9 CAD Semester Pass](https://brightspacemcp.com/pro/).
+
 ## Quick start
 
 Claude Code users can use the one line above. For other apps, copy the snippet for your client. It needs Node.js 20 or newer.
